@@ -63,7 +63,8 @@ export const useLoggedInUserStore = defineStore({
         role: "",
         isLoggedIn: false
       });
-      this.$router.push("/");
+      // go straight to login, pushing "/" from the dashboard is no navigation at all so its data stayed on screen
+      this.$router.push("/login");
       toast.info("You have been logged out!")
     }
   },
